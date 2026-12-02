@@ -1,0 +1,28 @@
+# private Python (installed by install.bat, 230 MB)
+python/
+
+# generated on each computer
+data/
+logs/
+bench_results/
+dist/
+maps/
+__pycache__/
+*.pyc
+*.nbi
+*.nbc
+
+
+# development only (kept in the maintainer's copy, not needed to play)
+tests/
+bench.py
+requirements-dev.txt
+tools/replay.py
+tools/fidelity.py
+tools/probe_plan.py
+tools/probe_report.py
+tools/walk_report.py
+tools/survey_maps.py
+
+# development history (kept in the maintainer copy)
+docs/
