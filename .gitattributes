@@ -1,0 +1,3 @@
+# the Windows scripts need their own line ends, in the downloaded archive too
+*.bat text eol=crlf
+*.ps1 text eol=crlf
